@@ -42,16 +42,16 @@ const HeroSection: React.FC<HeroSectionProps> = ({ lang }) => {
       id="hero"
       className="hero-video-relative text-center text-white mb-5"
     >
-      <video
-        autoPlay
-        muted
-        loop
-        playsInline
-        className="hero-video"
-        src="/hero-image2.mp4"
-      >
-        <source src="/hero-image2.mp4" type="video/mp4" />
-      </video>
+    <video
+  autoPlay
+  muted
+  loop
+  playsInline
+  className="hero-video"
+  poster="/hero-thumbnail.jpg"
+>
+  <source src="/hero-image2.mp4" type="video/mp4" />
+</video>
 
       <Container className="d-flex flex-column justify-content-center align-items-center h-100">
         <motion.h1
