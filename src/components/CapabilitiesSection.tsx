@@ -1,6 +1,4 @@
 
-// src/components/CapabilitiesSection.tsx
-
 import React from "react";
 import { Container, Col } from "react-bootstrap";
 import { IconType } from "react-icons";
@@ -176,6 +174,24 @@ const capabilitiesData: Capability[] = [
     ),
   },
   {
+    id: "seo",
+    icons: [{ component: FaSearch, color: "#4285F4" }],
+    textJa: (
+      <>
+        SEO対策・検索キーワードの整理・
+        <br />
+        検索流入の改善
+      </>
+    ),
+    textEn: (
+      <>
+        SEO & Keyword Research
+        <br />
+        Search Visibility Optimization
+      </>
+    ),
+  },
+  {
     id: "web-technical",
     icons: [{ component: FaCode, color: "#7952B3" }],
     textJa: (
@@ -195,7 +211,7 @@ const capabilitiesData: Capability[] = [
   },
   {
     id: "data-reporting",
-    icons: [{ component: FaSearch, color: "#17A2B8" }],
+    icons: [{ component: FaChartBar, color: "#17A2B8" }],
     textJa: (
       <>
         データ分析・レポート作成・

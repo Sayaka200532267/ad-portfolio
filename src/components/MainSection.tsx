@@ -78,6 +78,18 @@ const comparisonData: ComparisonPair[] = [
     solutionEn:
       "I work as your web and marketing partner, helping you identify challenges, explore solutions, and put them into action—from website development to analytics.",
   },
+
+  {
+    problemJa:
+      "検索結果にWebサイトが表示されない、検索からのアクセスが増えない",
+    problemEn:
+      "Your website isn't appearing in search results, and you're not getting enough organic traffic.",
+    solutionJa:
+      "検索キーワードやWebサイトの構造、ページ内容、技術的な設定を確認し、SEOの観点から改善策を提案します。検索エンジンに適切に認識され、検索からのアクセス増加につながるサイトづくりをサポートします。",
+    solutionEn:
+      "I review your website structure, content, keywords, and technical SEO settings to identify opportunities to improve search visibility and attract more organic traffic.",
+  },
+
 ];
 
 const MainSection: React.FC<MainSectionProps> = ({ lang }) => {
