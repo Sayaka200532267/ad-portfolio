@@ -48,7 +48,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ lang }) => {
   loop
   playsInline
   className="hero-video"
-  poster="/hero-thumbnail.jpg"
+  poster="/hero-thumbnail.png"
 >
   <source src="/hero-image2.mp4" type="video/mp4" />
 </video>
